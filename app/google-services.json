@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "959433650186",
+    "firebase_url": "https://m-safiri-614b2-default-rtdb.firebaseio.com",
+    "project_id": "m-safiri-614b2",
+    "storage_bucket": "m-safiri-614b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959433650186:android:1f9d8bc859b9c8be856ff3",
+        "android_client_info": {
+          "package_name": "com.jean.m_safari"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUh608XOGHnOUUMVIMbk9QMCg1DGZN-hY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
